@@ -5,17 +5,19 @@ Welcome to the ESXimager wiki!
 
 # Before Creating an Image 
 ## Required Perl Modules
-    use Tk;  
-    use Tk::ProgressBar;  
-    use Tk::MsgBox;  
-    use Tk::DirTree;  
-    use Tk::Pane;  
-    use Tk::Font;  
-    use Net::OpenSSH;  
-    use Net::SFTP::Foreign;  
-    use Data::Dumper;  
-    use Time::HiRes;
-TODO, get versions
+    use Tk;  (v804.028_503)
+    use Tk::ProgressBar;  (v4.014)
+    use Tk::MsgBox;  (v4.002)
+    use Tk::DirTree;  (v4.021)
+    use Tk::Pane;  (v4.007)
+    use Tk::Font;  (v4.004)
+    use Net::OpenSSH;  (v0.62)
+    use Net::SFTP::Foreign;  (v1.77)
+    use Data::Dumper;  (v2.124)
+    use Time::HiRes;  (v1.9726t)
+
+This code was tested working on Perl v5.10.1
+
 ## Enable SSH on ESXi 
 This tool connects and executed commands on the ESXi server via SSH which is disabled by default. 
 [How to enable SSH on ESXI](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2004746)
