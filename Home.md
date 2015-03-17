@@ -14,7 +14,7 @@ Welcome to the ESXimager wiki!
     use Net::OpenSSH;  (v0.62)
     use Net::SFTP::Foreign;  (v1.77)
     use Data::Dumper;  (v2.124)
-    use Time::HiRes;  (v1.9726t)
+    use Time::HiRes;  (v1.9726)
 
 This code was tested working on Perl v5.10.1
 
