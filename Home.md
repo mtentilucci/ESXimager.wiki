@@ -1,5 +1,12 @@
 Welcome to the ESXimager wiki!
 
+# About
+Tool creates digital forensics images of files from a VMware ESXi server. Hashes and transfers images from ESXi to an imaging machine via SFTP. 
+
+Written and Perl and utilizes Tk. 
+
+![Basic ESXimager GUI](http://i.imgur.com/pFwpiMf.png)
+
 # Usage
     esximager.pl
 
