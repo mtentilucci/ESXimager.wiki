@@ -1,7 +1,7 @@
 Welcome to the ESXimager wiki!
 
 # About
-This tool creates digital forensics images of files from a VMware ESXi server. Images are created with dd, MD5 and SHA1 hashes are calculated, and then transferred from an ESXi to an imaging machine via SFTP. 
+This tool creates digital forensics images of files from a VMware ESXi server. Images are created with dd, MD5 and SHA1 hashes are calculated, and then the images is transferred from an ESXi server to an imaging machine via SFTP. 
 
 Written and Perl and utilizes Tk. 
 
